@@ -1,6 +1,6 @@
 [Acuerdos de Equipo.pdf](https://github.com/user-attachments/files/17317637/Acuerdos.de.Equipo.pdf)
 
-### Acuerdos de trabajo: 
+### Acuerdos de trabajo
 * Todos los miembros del equipo nos comprometemos a asistir de manera puntual a las 
 reuniones de seguimiento pactadas y descritas en la metodología.  
 * El canal de comunicación es Slack y dado que el equipo se encuentra distribuido 
@@ -25,7 +25,7 @@ integrado con la revisión de un compañero mediante PR. Además, el trabajo int
 las ramas principales debe estar con las pruebas necesarias que garanticen su calidad. 
 Responsable: Todos los miembros del equipo.
 
-### Metodología de trabajo: 
+### Metodología de trabajo
 * Se utilizará GitFlow como metodología para el control de cambios. 
 * La reunión de planeación de la semana se realizará los lunes de cada semana a la 1 pm 
 Hora Colombiana, con el fin de realizar la planeación de la semana. (Tiempo estimado 1 
