@@ -19,9 +19,9 @@
 ## Listado de Tareas
 |Identificador|Nombre|Responsable Desarrollo|Tiempo Hrs|
 |--|--|--|--|
-|HU07-1|Creacion de la vista/modal para crear un album|xxxx|8|
-|HU07-2|Integrar vista con la lista de albums|xxxx|2|
-|HU07-3|Integrar componente con request & response del backend o servidor|xxxx|3|
+|HU07-1|Creacion de la vista/modal para crear|xxxx|8|
+|HU07-2|Integrar componente nuevo con el componente de listar |xxxx|2|
+|HU07-3|Integracion con request & response del backend|xxxx|3|
 |HU07-4|Pruebas unitarias|xxxx|4|
 |HU07-5|Pruebas funcionales|xxxx|1|
 
