@@ -12,7 +12,7 @@
 |*|Si la información obligatoria no está completa (Campos obligatorios), el sistema debe mostrar un mensaje de error e indicar los campos que faltan|
 |Puntos de Historias de Usuario| 5 |
 |Diseño UX/UI||
-||![image](https://github.com/user-attachments/assets/8bf5a267-0cc5-4fa8-889e-9208f3c3c9b7)![image](https://github.com/user-attachments/assets/3a9f64c2-feee-4ed7-9fc1-30debc346315)|
+||![image](https://github.com/user-attachments/assets/8bf5a267-0cc5-4fa8-889e-9208f3c3c9b7) ![image](https://github.com/user-attachments/assets/3a9f64c2-feee-4ed7-9fc1-30debc346315)|
 
 
 
