@@ -1,4 +1,4 @@
-| Identificador           | HU01                |
+| Identificador           | HU07                |
 |-------------------------|-----------------------------|
 | Nombre                  | Crear un álbum              |
 | Descripción             | Como coleccionista quiero agregar un álbum al listado |
