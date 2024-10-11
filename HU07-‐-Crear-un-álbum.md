@@ -19,11 +19,11 @@
 ## Listado de Tareas
 |Identificador|Nombre|Responsable Desarrollo|Tiempo Hrs|
 |--|--|--|--|
-|HU07-1|Creacion de la vista/modal para crear|xxxx|8|
-|HU07-2|Integrar componente nuevo con el componente de listar |xxxx|2|
-|HU07-3|Integracion con request & response del backend|xxxx|3|
-|HU07-4|Pruebas unitarias|xxxx|4|
-|HU07-5|Pruebas funcionales|xxxx|1|
+|HU07-1|Creacion de la vista/modal para crear|TBD|8|
+|HU07-2|Integrar componente nuevo con el componente de listar |TBD|2|
+|HU07-3|Integracion con request & response del backend|TBD|3|
+|HU07-4|Pruebas unitarias|TBD|4|
+|HU07-5|Pruebas funcionales|TBD|1|
 
 
 ### Revisión
