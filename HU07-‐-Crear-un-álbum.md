@@ -8,11 +8,13 @@
 |  | Cover: URL o archivo de la imagen de la carátula (opcional) |
 |  | Fecha de publicacion: Fecha de lanzamiento del álbum (obligatorio)|
 |  | Descripción : Descripción del álbum (opcional)  |
+|  | Genero : Genero al que pertenece el album (opcional)  |
+|  | Sello : Sello discografico que produce el album (opcional)  |
 |||
 |*|Al guardar, el álbum debe ser visible en el listado de álbumes del coleccionista|
 |*|Si la información obligatoria no está completa (Campos obligatorios), el sistema debe mostrar un mensaje de error e indicar los campos que faltan|
 |Puntos de Historias de Usuario| 5 |
-|Diseño UX/UI||
+|Diseño UX/UI|![image](https://github.com/user-attachments/assets/5f9a6581-beb6-464e-b5f4-59ee0c8902d3)|
 
 
 
