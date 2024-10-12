@@ -1,7 +1,7 @@
 | Identificador           | HU07                |
 |-------------------------|-----------------------------|
 | Nombre                  | Crear un álbum              |
-| Descripción             | Como coleccionista quiero agregar un álbum al listado |
+| Descripción             | Como coleccionista quiero agregar un álbum al listado para ver los albums disponibles en la aplicacion |
 | Criterios de aceptación |   |
 |*|El coleccionista debe poder ingresar la información del álbum, que incluye al menos|
 |  | Nombre: Nombre del álbum (obligatorio) |
