@@ -30,11 +30,11 @@
 ### Revisión
 | Criterio      | Comentario       | Realizado por |
 |---------------|------------------|---------------|
-| Completo      | | |
-| Consistente   |  | |
-| Negociable    |  | |
-| Valiosa       |  | |
-| Estimable     |  | |
-| Pequeña       |  | |
-| Comprobable   |  | |
+| Completo      | La historia de usuario cumple con la totalidad de la funcionalidad requerida | Angel Racini|
+| Consistente   | La historia de usuario solo tiene como alcance una unica funcionalidad | Angel Racini |
+| Negociable    | Los criterios de aceptacion son suficientes para iniciar a trabajar y extensibles en caso de cambios | Angel Racini|
+| Valiosa       | La funcionalidad requerida es valiosa para los usuarios y hace parte del core de la aplicacion | Angel Racini|
+| Estimable     | Los criterios de aceptación son estimables y hacen referencia a tareas atomicas | Angel Racini|
+| Pequeña       | La HU es suficiente para poder ser trabajada en un sprint | Angel Racini|
+| Comprobable   | La HU y los criterios de aceptación son suficientemente claros y comprobables a traves de pruebas aceptación y pruebas automatizadas | Angel Racini|
 
