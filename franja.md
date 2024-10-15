@@ -1,0 +1,1 @@
+La reunión de planeación de la semana se realizará los lunes de cada semana a la 1 pm Hora Colombiana, con el fin de realizar la planeación de la semana. (Tiempo estimado 1 hr). En caso de ser lunes festivo se realizará los días martes a ala 1pm. 
