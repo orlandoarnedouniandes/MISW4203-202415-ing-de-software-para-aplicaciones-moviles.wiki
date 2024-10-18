@@ -18,3 +18,9 @@ Wiesner Gonzalez | Helvert Giovanny | h.wiesner@uniandes.edu.co  | helverinio|
 
 ### [Sprint 3](https://github.com/orlandoarnedouniandes/MISW4203-202415-ing-de-software-para-aplicaciones-moviles/wiki/Sprint-3)
 
+## Evidencia de reuniones semanales
+### [Semana 1](https://youtu.be/P-eFV-9MJpE)
+### [Semana 2](https://youtu.be/TVVJ6rCSeh0)
+
+
+
