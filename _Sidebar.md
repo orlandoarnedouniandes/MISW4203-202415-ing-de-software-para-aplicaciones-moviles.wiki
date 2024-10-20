@@ -8,6 +8,7 @@
 > * [Imagenes](imagenes-prototipo)
 > * [Franja reunión](franja)
 > * [Reunión semana 1](https://youtu.be/P-eFV-9MJpE)
+> * [Reunión semana 2](https://youtu.be/TVVJ6rCSeh0)
 * [Sprint 1](Sprint-1)
 * [Sprint 2](Sprint-1)
 * [Sprint 3](Sprint-1)
