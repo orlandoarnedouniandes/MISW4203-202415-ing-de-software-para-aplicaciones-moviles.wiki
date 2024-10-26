@@ -24,6 +24,7 @@ Wiesner Gonzalez | Helvert Giovanny | h.wiesner@uniandes.edu.co  | helverinio|
 ### [Semana 3](https://youtu.be/U9dqcqJ4_dY)
 
 ## Estrategia de pruebas
+### [Plan de pruebas](https://github.com/orlandoarnedouniandes/MISW4203-202415-ing-de-software-para-aplicaciones-moviles/wiki/Estrategia-de-pruebas)
 
 
 
