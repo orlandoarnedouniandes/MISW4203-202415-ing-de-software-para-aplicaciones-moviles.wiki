@@ -21,6 +21,7 @@ Wiesner Gonzalez | Helvert Giovanny | h.wiesner@uniandes.edu.co  | helverinio|
 ## Evidencia de reuniones semanales
 ### [Semana 1](https://youtu.be/P-eFV-9MJpE)
 ### [Semana 2](https://youtu.be/TVVJ6rCSeh0)
+### [Semana 3](https://youtu.be/U9dqcqJ4_dY)
 
 
 
