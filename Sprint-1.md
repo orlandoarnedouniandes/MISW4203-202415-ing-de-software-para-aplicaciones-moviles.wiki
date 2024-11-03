@@ -20,7 +20,7 @@
 [Estrategia-de-pruebas](Estrategia-de-pruebas)
 
 #### Calidad
-[Inventario de pruebas]()
+[Inventario de pruebas](https://1drv.ms/x/s!AsVilW-NhwgLgfxJ6zmzrPD7CVSvxg?e=31K4jF)
 
 #### Retrospectiva
 [retrospectiva](https://miro.com/app/board/uXjVKq-LJLU=/)
