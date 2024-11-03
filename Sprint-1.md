@@ -22,5 +22,5 @@
 #### Calidad
 [Inventario de pruebas]()
 
-#### retrospectiva
+#### Retrospectiva
 [retrospectiva](https://miro.com/app/board/uXjVKq-LJLU=/)
