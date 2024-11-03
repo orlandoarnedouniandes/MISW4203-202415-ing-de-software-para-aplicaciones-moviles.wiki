@@ -16,18 +16,8 @@
 
 ####  Documentación
 [Diseño Arquitectónico](arquitectura)
-[Estrategia-de-pruebas](Estrategia-de-pruebas)
 
-# Historia de Usuario implementada
-## Estrategia de pruebas
 [Estrategia-de-pruebas](Estrategia-de-pruebas)
-## Diseño arquitectónico
-[Diseño Arquitectónico](arquitectura)
-## Artefactos de prueba
-### Inventario
-### Scripts/casos de prueba en espresso
-### reportes de defectos
-### Código de la app
 
 # retrospectiva
 [retrospectiva](https://miro.com/app/board/uXjVKq-LJLU=/)
