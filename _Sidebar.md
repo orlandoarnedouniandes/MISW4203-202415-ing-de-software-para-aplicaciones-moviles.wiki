@@ -15,7 +15,7 @@
 > * [Reunión Semana 4](https://youtu.be/T6-X-Yc5qV0)
 > * [Diseño Arquitectónico](arquitectura)
 > * [Estrategia-de-pruebas](Estrategia-de-pruebas)
-> * [Inventario de pruebas](https://1drv.ms/x/s!AsVilW-NhwgLgfxJ6zmzrPD7CVSvxg?e=31K4jF)
+> * [Inventario de pruebas Manuales](https://1drv.ms/x/s!AsVilW-NhwgLgfxJ6zmzrPD7CVSvxg?e=31K4jF)
 > * [retrospectiva](https://miro.com/app/board/uXjVKq-LJLU=/)
 * [Sprint 2](Sprint-2)
 * [Sprint 3](Sprint-3)
