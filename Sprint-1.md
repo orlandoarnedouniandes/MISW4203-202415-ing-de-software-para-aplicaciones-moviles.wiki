@@ -19,5 +19,8 @@
 
 [Estrategia-de-pruebas](Estrategia-de-pruebas)
 
+#### Calidad
+[Inventario de pruebas]()
+
 # retrospectiva
 [retrospectiva](https://miro.com/app/board/uXjVKq-LJLU=/)
