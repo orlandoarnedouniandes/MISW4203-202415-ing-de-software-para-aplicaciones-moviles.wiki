@@ -7,5 +7,9 @@
 ## Diagrama de paquetes
 ![pakageapp](https://github.com/user-attachments/assets/5021cedb-b647-46fd-96f6-afc4976e07d6)
 
+## Diagrama de despliegue
+![despliegue](https://github.com/user-attachments/assets/b44a6994-64ec-448a-bd24-5fab2cc5fcfe)
+
+
 
 
