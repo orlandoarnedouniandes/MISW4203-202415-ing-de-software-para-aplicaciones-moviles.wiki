@@ -32,7 +32,6 @@ Wiesner Gonzalez | Helvert Giovanny | h.wiesner@uniandes.edu.co  | helverinio|
 ## Restrospectiva
 
 [Inception](https://github.com/orlandoarnedouniandes/MISW4203-202415-ing-de-software-para-aplicaciones-moviles/wiki/Retrospectiva-Inception)
-
-
+[Sprint 1](https://github.com/orlandoarnedouniandes/MISW4203-202415-ing-de-software-para-aplicaciones-moviles/wiki/Retrospectiva-Sprint-1)
 
 
