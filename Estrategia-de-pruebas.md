@@ -1,6 +1,5 @@
 
-[Estrategia de pruebas Álbumes de Música.pdf](https://github.com/user-attachments/files/17607752/Estrategia.de.pruebas.Albumes.de.Musica.pdf)
-
+[Estrategia de pruebas Álbumes de Música.pdf](https://github.com/user-attachments/files/17688458/Estrategia.de.pruebas.Albumes.de.Musica.pdf)
 
 
 <html>
