@@ -5,3 +5,33 @@
 |[HU02](HU02)|Consultar la información detallada de un álbum|Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él|Javier Estupiñan|Orlando Arnedo|
 |[HU04](HU04)|Consultar la información detallada de un artista|Como usuario visitante quiero ver el detalle de artista para ampliar la información sobre el|Helvert Wiesner|Javier Estupiñan|
 |[HU05](HU05)|Consultar listado de coleccionistas|Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese|Angel Racini|Helvert Wiesner|
+
+### APK
+[TODO APK]()
+
+### Reuniones
+
+[Semana 5](https://www.youtube.com/watch?v=3sbMW-xK2JQ)
+
+[TODO-Semana 6]()
+
+### Retrospectiva
+
+[Retrospectiva](https://miro.com/app/board/uXjVLHHVjQ0=/)
+
+### Documentación
+
+[Diseño Arquitectónico](arquitectura)
+
+[Estrategia-de-pruebas](Estrategia-de-pruebas)
+
+[TODO - Reflexión estimación i1]()
+
+[TODO - Gráfica velocidad i1]()
+
+[TODO - Detalle micro-optimizaciones]()
+
+### Calidad
+[TODO - Inventario de pruebas Manuales]()
+
+[TODO - Resultado Perfilamiento App]()
