@@ -1,6 +1,6 @@
 ## Menu
 
-* [Incepción](Inception)
+* [Inception](Inception)
 > * [Acuerdos de Trabajo](acuerdos-de-equipo)
 > * [Backlog del Producto](backlog-del-producto)
 > * [Prototipo](https://www.figma.com/design/6ykheTywXckpFhwxWlf1aJ/MISW4203-202415-ing-de-software-para-aplicaciones-moviles?node-id=0-1&t=1eI2XOsQkEK1JHJ1-1)
@@ -18,4 +18,15 @@
 > * [Inventario de pruebas Manuales](https://1drv.ms/x/s!AsVilW-NhwgLgfxJ6zmzrPD7CVSvxg?e=31K4jF)
 > * [retrospectiva](https://miro.com/app/board/uXjVKq-LJLU=/)
 * [Sprint 2](Sprint-2)
+> * [TODO - APK Sprint 2]()
+> * [Reunión Semana 5](https://www.youtube.com/watch?v=3sbMW-xK2JQ)
+> * [TODO-reunión Semana 6]()
+> * [Retrospectiva](https://miro.com/app/board/uXjVLHHVjQ0=/)
+> * [Diseño Arquitectónico](arquitectura)
+> * [Estrategia-de-pruebas](Estrategia-de-pruebas)
+> * [TODO - Reflexión estimación i1]()
+> * [TODO - Grafica velocidad i1]()
+> * [TODO - Detalle micro-optimizaciones]()
+> * [TODO - Inventario de pruebas Manuales]()
+> * [TODO - Resultados Perfilamiento App]()
 * [Sprint 3](Sprint-3)
