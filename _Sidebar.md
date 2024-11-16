@@ -25,7 +25,7 @@
 > * [Diseño Arquitectónico](arquitectura)
 > * [Estrategia-de-pruebas](Estrategia-de-pruebas)
 > * [TODO - Reflexión estimación i1]()
-> * [TODO - Grafica velocidad i1]()
+> * [Grafica velocidad i1](https://github.com/orlandoarnedouniandes/MISW4203-202415-ing-de-software-para-aplicaciones-moviles/wiki/Grafica-velocidad)
 > * [TODO - Detalle micro-optimizaciones]()
 > * [TODO - Inventario de pruebas Manuales]()
 > * [TODO - Resultados Perfilamiento App]()
