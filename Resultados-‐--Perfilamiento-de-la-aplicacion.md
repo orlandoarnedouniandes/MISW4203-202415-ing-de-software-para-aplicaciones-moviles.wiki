@@ -9,7 +9,7 @@
 
 ###  Análisis de resultados:
 
-* No se nota fuerte carga de procesamiento en inicialización de objetos, lo que supone que estos se inaicializan de forma estatica en el boostrap de la misma, y no por cada llamado a métodos.
+* No se nota fuerte carga de procesamiento en inicialización de objetos, ya que estos inicializan de forma estática en el boostrap de la misma, y no por cada llamado a métodos.
 
 * Se nota que la mayor parte de la carga de CPU se da en la carga de elementos nativos como lo puede ser subprocesos propios de android y la carga de interfaces graficas.
 
