@@ -26,7 +26,7 @@
 > * [Estrategia-de-pruebas](Estrategia-de-pruebas)
 > * [TODO - Reflexión estimación i1]()
 > * [Grafica velocidad i1](https://github.com/orlandoarnedouniandes/MISW4203-202415-ing-de-software-para-aplicaciones-moviles/wiki/Grafica-velocidad)
-> * [Detalle micro-optimizaciones](https://github.com/orlandoarnedouniandes/MISW4203-202415-ing-de-software-para-aplicaciones-moviles/wiki/Detalle-de-%E2%80%90--Microoptimizaciones)
+> * [Detalle micro-optimizaciones](https://github.com/orlandoarnedouniandes/MISW4203-202415-ing-de-software-para-aplicaciones-moviles/wiki/Detalle-de-micro%E2%80%90optimizaciones)
 > * [TODO - Inventario de pruebas Manuales]()
 > * [Resultados Perfilamiento Aplicación](https://github.com/orlandoarnedouniandes/MISW4203-202415-ing-de-software-para-aplicaciones-moviles/wiki/Resultados-%E2%80%90--Perfilamiento-de-la-aplicacion)
 * [Sprint 3](Sprint-3)
