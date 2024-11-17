@@ -28,5 +28,5 @@
 > * [Grafica velocidad i1](https://github.com/orlandoarnedouniandes/MISW4203-202415-ing-de-software-para-aplicaciones-moviles/wiki/Grafica-velocidad)
 > * [TODO - Detalle micro-optimizaciones]()
 > * [TODO - Inventario de pruebas Manuales]()
-> * [TODO - Resultados Perfilamiento App]()
+> * [TODO - Resultados Perfilamiento App](https://github.com/orlandoarnedouniandes/MISW4203-202415-ing-de-software-para-aplicaciones-moviles/wiki/perfilamiento-de-la-app)
 * [Sprint 3](Sprint-3)
