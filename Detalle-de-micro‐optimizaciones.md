@@ -56,7 +56,7 @@
 
 * **Manejo de Errores**: La función ahora tiene un manejo básico de errores para la solicitud de red. Si algo falla, devuelve una lista vacía, evitando que la aplicación se bloquee.
 
-* **Almacenamiento en Caché Eficiente**: `cachedAlbums` se actualiza después de la solicitud de red y la operación de base de datos, asegurando que siempre estés trabajando con datos actualizados.
+* **Almacenamiento en Caché Eficiente**: `cachedAlbums` se actualiza después de la solicitud de red y la operación de base de datos, asegurando que siempre se este trabajando con datos actualizados.
 
 * **Uso de Transacciones de Room**: Room envuelve automáticamente la función `insertAll` en una transacción. Sin embargo, si se necesita una optimización adicional, se puede envolver manualmente con `albumDao.insertAll(albumEntities)` para asegurar que todas las operaciones de inserción se realicen de manera eficiente.
 
@@ -66,10 +66,10 @@
   Usar `async` permite que las dos solicitudes a la red (`api.getArtists()` y `api.getBands()`) se ejecuten en paralelo, lo que puede reducir el tiempo total de estas solicitudes.
 
 * **Inserción Combinada en la Base de Datos**:
-  En lugar de llamar a `insertAll` dos veces, para artistas y bandas por separado, las combiné en una lista única (`combinedArtists`) e inserté todas al mismo tiempo. Esto reduce el número de operaciones en la base de datos, mejorando el rendimiento.
+  En lugar de llamar a `insertAll` dos veces, para artistas y bandas por separado, se combino en una lista única (`combinedArtists`) y se inserto todas al mismo tiempo. Esto reduce el número de operaciones en la base de datos, mejorando el rendimiento.
 
 * **Duplicación de Código**:
-  El mapeo de `ArtistEntity` a `Artist` estaba duplicado en ambas ramas de éxito y fracaso. Para evitar esto, creé una función de ayuda `toArtist()` como función de extensión en `ArtistEntity`.
+  El mapeo de `ArtistEntity` a `Artist` estaba duplicado en ambas ramas de éxito y fracaso. Para evitar esto, se creo una función de ayuda `toArtist()` como función de extensión en `ArtistEntity`.
 
 * **Manejo de Errores**:
-  En lugar de solo imprimir la traza del error, utilicé `Log.e` para registrar el mensaje de error. También se podría implementar un manejo de errores más robusto si es necesario (por ejemplo, reintentando la solicitud).
+  En lugar de solo imprimir la traza del error, se utilizo `Log.e` para registrar el mensaje de error. También se podría implementar un manejo de errores más robusto si es necesario (por ejemplo, reintentando la solicitud).
