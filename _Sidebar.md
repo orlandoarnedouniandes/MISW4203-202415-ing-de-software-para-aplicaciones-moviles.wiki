@@ -24,7 +24,7 @@
 > * [Retrospectiva](https://miro.com/app/board/uXjVLHHVjQ0=/)
 > * [Diseño Arquitectónico](arquitectura)
 > * [Estrategia-de-pruebas](Estrategia-de-pruebas)
-> * [TODO - Reflexión estimación i1]()
+> * [Reflexión estimación i1](reflexioni1)
 > * [Grafica velocidad i1](https://github.com/orlandoarnedouniandes/MISW4203-202415-ing-de-software-para-aplicaciones-moviles/wiki/Grafica-velocidad)
 > * [Detalle micro-optimizaciones](https://github.com/orlandoarnedouniandes/MISW4203-202415-ing-de-software-para-aplicaciones-moviles/wiki/Detalle-de-micro%E2%80%90optimizaciones)
 > * [TODO - Inventario de pruebas Manuales]()
