@@ -13,7 +13,7 @@
 
 [Semana 5](https://www.youtube.com/watch?v=3sbMW-xK2JQ)
 
-[TODO-Semana 6]()
+[Semana 6](https://www.youtube.com/watch?v=hXkau4ETgmY)
 
 ### Retrospectiva
 
