@@ -34,4 +34,4 @@
 ### Calidad
 [Inventario de pruebas Manuales](https://1drv.ms/x/s!AsVilW-NhwgLgfxJ6zmzrPD7CVSvxg?e=31K4jF)
 
-[TODO - Resultado Perfilamiento App]()
+[Resultados Perfilamiento Aplicación](https://github.com/orlandoarnedouniandes/MISW4203-202415-ing-de-software-para-aplicaciones-moviles/wiki/Resultados-%E2%80%90--Perfilamiento-de-la-aplicacion)
