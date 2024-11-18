@@ -25,7 +25,7 @@
 
 [Estrategia-de-pruebas](Estrategia-de-pruebas)
 
-[TODO - Reflexión estimación i1]()
+[Reflexión estimación i1](reflexioni1)
 
 [TODO - Gráfica velocidad i1]()
 
