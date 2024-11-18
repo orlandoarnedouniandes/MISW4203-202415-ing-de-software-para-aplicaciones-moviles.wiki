@@ -32,6 +32,6 @@
 [Detalle micro-optimizaciones](https://github.com/orlandoarnedouniandes/MISW4203-202415-ing-de-software-para-aplicaciones-moviles/wiki/Detalle-de-micro%E2%80%90optimizaciones)
 
 ### Calidad
-[TODO - Inventario de pruebas Manuales]()
+[Inventario de pruebas Manuales](https://1drv.ms/x/s!AsVilW-NhwgLgfxJ6zmzrPD7CVSvxg?e=31K4jF)
 
 [TODO - Resultado Perfilamiento App]()
