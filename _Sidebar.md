@@ -20,7 +20,7 @@
 * [Sprint 2](Sprint-2)
 > * [APK Sprint 2](https://1drv.ms/u/s!AsVilW-NhwgLgf1uGvCSM9FcPlSS7A?e=sMQCQO)
 > * [Reunión Semana 5](https://www.youtube.com/watch?v=3sbMW-xK2JQ)
-> * [TODO-reunión Semana 6]()
+> * [reunión Semana 6](https://www.youtube.com/watch?v=hXkau4ETgmY)
 > * [Retrospectiva](https://miro.com/app/board/uXjVLHHVjQ0=/)
 > * [Diseño Arquitectónico](arquitectura)
 > * [Estrategia-de-pruebas](Estrategia-de-pruebas)
