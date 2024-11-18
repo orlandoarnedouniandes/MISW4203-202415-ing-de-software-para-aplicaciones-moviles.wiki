@@ -18,7 +18,7 @@
 > * [Inventario de pruebas Manuales](https://1drv.ms/x/s!AsVilW-NhwgLgfxJ6zmzrPD7CVSvxg?e=31K4jF)
 > * [retrospectiva](https://miro.com/app/board/uXjVKq-LJLU=/)
 * [Sprint 2](Sprint-2)
-> * [TODO - APK Sprint 2]()
+> * [APK Sprint 2](https://1drv.ms/u/s!AsVilW-NhwgLgf1uGvCSM9FcPlSS7A?e=sMQCQO)
 > * [Reunión Semana 5](https://www.youtube.com/watch?v=3sbMW-xK2JQ)
 > * [TODO-reunión Semana 6]()
 > * [Retrospectiva](https://miro.com/app/board/uXjVLHHVjQ0=/)
