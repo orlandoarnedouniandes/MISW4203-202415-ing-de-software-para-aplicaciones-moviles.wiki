@@ -27,9 +27,9 @@
 
 [Reflexión estimación i1](reflexioni1)
 
-[Grafica velocidad i1](https://github.com/orlandoarnedouniandes/MISW4203-202415-ing-de-software-para-aplicaciones-moviles/wiki/Grafica-velocidad)
+[Gráfica velocidad i1](https://github.com/orlandoarnedouniandes/MISW4203-202415-ing-de-software-para-aplicaciones-moviles/wiki/Grafica-velocidad)
 
-[TODO - Detalle micro-optimizaciones]()
+[Detalle micro-optimizaciones](https://github.com/orlandoarnedouniandes/MISW4203-202415-ing-de-software-para-aplicaciones-moviles/wiki/Detalle-de-micro%E2%80%90optimizaciones)
 
 ### Calidad
 [TODO - Inventario de pruebas Manuales]()
