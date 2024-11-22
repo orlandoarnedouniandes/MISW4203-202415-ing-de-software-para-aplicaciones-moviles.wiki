@@ -5,3 +5,34 @@ Sprint 3 (Work Space)
 |[HU06](HU06)|Consultar la información detallada de coleccionista|Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales|Angel Racini|Helvert Wiesner|
 |[HU07](https://github.com/orlandoarnedouniandes/MISW4203-202415-ing-de-software-para-aplicaciones-moviles/wiki/HU07-%E2%80%90-Crear-un-%C3%A1lbum)|Crear un álbum|Como coleccionista quiero agregar un álbum al listado|Orlando Arnedo|Angel Racini|
 |[HU08](https://github.com/orlandoarnedouniandes/MISW4203-202415-ing-de-software-para-aplicaciones-moviles/wiki/HU08-%E2%80%90-Asociar-tracks-con-un-%C3%A1lbum)|Asociar tracks con un álbum|Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo|Orlando Arnedo|Angel Racini|
+
+
+### APK
+[TODO APK]()
+
+### Reuniones
+
+[TODO Semana 7]()
+
+[TODO Semana 8]()
+
+### Retrospectiva
+
+[TODO Retrospectivo sprint 2]()
+
+### Documentación
+
+[Diseño Arquitectónico](arquitectura)
+
+[Estrategia-de-pruebas](Estrategia-de-pruebas)
+
+[Reflexión estimación i1](reflexioni1)
+
+[Gráfica velocidad i1](https://github.com/orlandoarnedouniandes/MISW4203-202415-ing-de-software-para-aplicaciones-moviles/wiki/Grafica-velocidad)
+
+[Detalle micro-optimizaciones](https://github.com/orlandoarnedouniandes/MISW4203-202415-ing-de-software-para-aplicaciones-moviles/wiki/Detalle-de-micro%E2%80%90optimizaciones)
+
+### Calidad
+[Inventario de pruebas Manuales](https://1drv.ms/x/s!AsVilW-NhwgLgfxJ6zmzrPD7CVSvxg?e=31K4jF)
+
+[Resultados Perfilamiento Aplicación](https://github.com/orlandoarnedouniandes/MISW4203-202415-ing-de-software-para-aplicaciones-moviles/wiki/Resultados-%E2%80%90--Perfilamiento-de-la-aplicacion)
