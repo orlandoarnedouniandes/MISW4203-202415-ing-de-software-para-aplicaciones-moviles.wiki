@@ -26,13 +26,19 @@ Sprint 3 (Work Space)
 
 [Estrategia-de-pruebas](Estrategia-de-pruebas)
 
-[Reflexión estimación i1](reflexioni1)
+[TODO Reflexión estimación i2](reflexioni2)
 
-[Gráfica velocidad i1](https://github.com/orlandoarnedouniandes/MISW4203-202415-ing-de-software-para-aplicaciones-moviles/wiki/Grafica-velocidad)
+[TODO Gráfica velocidad i2](velocidadi2)
 
 [Detalle micro-optimizaciones](https://github.com/orlandoarnedouniandes/MISW4203-202415-ing-de-software-para-aplicaciones-moviles/wiki/Detalle-de-micro%E2%80%90optimizaciones)
 
-### Calidad
-[Inventario de pruebas Manuales](https://1drv.ms/x/s!AsVilW-NhwgLgfxJ6zmzrPD7CVSvxg?e=31K4jF)
+[TODO Buenas prácticas](buenas-practicas)
 
-[Resultados Perfilamiento Aplicación](https://github.com/orlandoarnedouniandes/MISW4203-202415-ing-de-software-para-aplicaciones-moviles/wiki/Resultados-%E2%80%90--Perfilamiento-de-la-aplicacion)
+[Resultado Perfilamiento Aplicación](https://github.com/orlandoarnedouniandes/MISW4203-202415-ing-de-software-para-aplicaciones-moviles/wiki/Resultados-%E2%80%90--Perfilamiento-de-la-aplicacion)
+
+[TODO Análisis de accesibilidad](analisis-accesibilidad)
+
+### Calidad
+[Resultados de la estrategia de pruebas](https://1drv.ms/x/s!AsVilW-NhwgLgfxJ6zmzrPD7CVSvxg?e=31K4jF)
+[TODO - revisión accesibilidad](accesibilidad)
+
