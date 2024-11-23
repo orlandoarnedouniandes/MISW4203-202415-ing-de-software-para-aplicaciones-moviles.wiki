@@ -25,6 +25,7 @@ Wiesner Gonzalez | Helvert Giovanny | h.wiesner@uniandes.edu.co  | helverinio|
 ### [Semana 4](https://youtu.be/T6-X-Yc5qV0)
 ### [Semana 5](https://youtu.be/3sbMW-xK2JQ)
 ### [Semana 6](https://youtu.be/hXkau4ETgmY)
+### [Semana 7](https://youtu.be/NcMLaubuhKk)
 
 
 ## Estrategia de pruebas
