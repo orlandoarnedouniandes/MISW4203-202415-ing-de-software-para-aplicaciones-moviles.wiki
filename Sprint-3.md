@@ -18,7 +18,7 @@ Sprint 3 (Work Space)
 
 ### Retrospectiva
 
-[TODO Retrospectivo sprint 2]()
+[Retrospectivo sprint 2](https://miro.com/app/board/uXjVLAvqCNs=/?share_link_id=306671102239)
 
 ### Documentación
 
