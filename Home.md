@@ -37,4 +37,6 @@ Wiesner Gonzalez | Helvert Giovanny | h.wiesner@uniandes.edu.co  | helverinio|
 
 ### [Sprint 1](https://github.com/orlandoarnedouniandes/MISW4203-202415-ing-de-software-para-aplicaciones-moviles/wiki/Retrospectiva-Sprint-1)
 
+### [Sprint 2](https://github.com/orlandoarnedouniandes/MISW4203-202415-ing-de-software-para-aplicaciones-moviles/wiki/Retrospectiva-Sprint-2)
+
 
