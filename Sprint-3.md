@@ -12,7 +12,7 @@ Sprint 3 (Work Space)
 
 ### Reuniones
 
-[TODO Semana 7]()
+[Semana 7](https://www.youtube.com/watch?v=NcMLaubuhKk)
 
 [TODO Semana 8]()
 
