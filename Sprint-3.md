@@ -32,7 +32,7 @@ Sprint 3 (Work Space)
 
 [Detalle micro-optimizaciones](https://github.com/orlandoarnedouniandes/MISW4203-202415-ing-de-software-para-aplicaciones-moviles/wiki/Detalle-de-micro%E2%80%90optimizaciones)
 
-[TODO Buenas prácticas](buenas-practicas)
+[Buenas prácticas](buenas-practicas)
 
 [Resultado Perfilamiento Aplicación](https://github.com/orlandoarnedouniandes/MISW4203-202415-ing-de-software-para-aplicaciones-moviles/wiki/Resultados-%E2%80%90--Perfilamiento-de-la-aplicacion)
 
