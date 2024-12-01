@@ -25,9 +25,7 @@ Sprint 3 (Work Space)
 
 [Estrategia-de-pruebas](Estrategia-de-pruebas)
 
-[TODO Reflexión estimación i2](reflexioni2)
-
-[TODO Gráfica velocidad i2](velocidadi2)
+[Gráfica velocidad i2](velocidadi2)
 
 [Detalle micro-optimizaciones](https://github.com/orlandoarnedouniandes/MISW4203-202415-ing-de-software-para-aplicaciones-moviles/wiki/Detalle-de-micro%E2%80%90optimizaciones)
 
