@@ -37,4 +37,4 @@ Sprint 3 (Work Space)
 
 ### Calidad
 [Resultados de la estrategia de pruebas](https://1drv.ms/x/s!AsVilW-NhwgLgfxJ6zmzrPD7CVSvxg?e=31K4jF)
-
+[Pruebas de reconocimiento aleatorias y de exploración sistemática](reconocimiento)
