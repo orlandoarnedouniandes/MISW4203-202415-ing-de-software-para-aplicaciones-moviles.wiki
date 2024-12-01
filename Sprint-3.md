@@ -33,7 +33,7 @@ Sprint 3 (Work Space)
 
 [Resultado Perfilamiento Aplicación](https://github.com/orlandoarnedouniandes/MISW4203-202415-ing-de-software-para-aplicaciones-moviles/wiki/Resultados-%E2%80%90--Perfilamiento-de-la-aplicacion)
 
-[TODO Análisis de accesibilidad](analisis-accesibilidad)
+[Análisis de accesibilidad](analisis-accesibilidad)
 
 ### Calidad
 [Resultados de la estrategia de pruebas](https://1drv.ms/x/s!AsVilW-NhwgLgfxJ6zmzrPD7CVSvxg?e=31K4jF)
