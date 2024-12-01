@@ -40,5 +40,6 @@
 > * [Detalle micro-optimizaciones](https://github.com/orlandoarnedouniandes/MISW4203-202415-ing-de-software-para-aplicaciones-moviles/wiki/Detalle-de-micro%E2%80%90optimizaciones)
 > * [Buenas prácticas](buenas-practicas)
 > * [Resultado Perfilamiento Aplicación](https://github.com/orlandoarnedouniandes/MISW4203-202415-ing-de-software-para-aplicaciones-moviles/wiki/Resultados-%E2%80%90--Perfilamiento-de-la-aplicacion)
+> * [Pruebas de reconocimiento aleatorias y de exploración sistemática](reconocimiento)
 > * [Análisis de accesibilidad](Accesibilidad)
 > * [Resultados de la estrategia de pruebas](https://1drv.ms/x/s!AsVilW-NhwgLgfxJ6zmzrPD7CVSvxg?e=31K4jF)
