@@ -8,13 +8,11 @@ Sprint 3 (Work Space)
 
 
 ### APK
-[APK Semana 7](https://1drv.ms/u/s!AsVilW-NhwgLgf5RFm5Rd2Lo3eijtg?e=eVPc6m)
+[TODO APK Semana 8]()
 
 ### Reuniones
-
-[Semana 7](https://www.youtube.com/watch?v=NcMLaubuhKk)
-
-[TODO Semana 8]()
+[Reunión Semana 7](https://www.youtube.com/watch?v=NcMLaubuhKk)
+[Reunión Semana 8](https://www.youtube.com/watch?v=XeGDgATzwV4)
 
 ### Retrospectiva
 
