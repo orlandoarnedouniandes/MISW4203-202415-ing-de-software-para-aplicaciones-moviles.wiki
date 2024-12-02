@@ -13,10 +13,9 @@
 
 * Se nota que la mayor parte de la carga de CPU se da en la carga de elementos nativos como lo puede ser subprocesos propios de android y la carga de interfaces graficas.
 
-* A nivel de código propio de la aplicación es notorio que hay dos elementos que son hotspots para el rendimiento percibido de la aplicación y se puede ver en el flamegraph que son: Las llamadas o peticiones a través de la libreria `okhttp `y la renderización de imágenes con `Picasso`. Estas dos operaciones son esperadas que tengan un fuerte impacto en el rendimiento dado que son tareas `IO`.
+* A nivel de código propio de la aplicación es notorio que hay un elemento que es `hotspot `para el rendimiento percibido de la aplicación y se puede ver en el flamegraph que son: Las llamadas o peticiones a través de la libreria `retrofit` (la cual es bastante performante). Esta operaciones es esperada que tengan un fuerte impacto en el rendimiento dado que es una tareas `IO`. 
 
-   - Como optimización de llamados HTTP se puede aplicar ciertos patrones para evitar el thread locking, como por ejemplo, establecer una caché en memoria para objetos repetitivos como main objects de las principales vistas: álbumes, artistas, coleccionistas.
-   - Para optimizar la renderización de imagenes, se podría hacer pruebas con otras librerías que ofrezcan un mejor rendimiento para las mismas operaciones.
+- Para este caso se lograron micro-otimizaciones para evitar el llamado a la API cada vez que se requiera un recurso, pero es inevitable en el boostrap de la app y en la carga inicial de algunas pantallas que no se note un "lag" percibido por el usuario por esto mismo.
 
 * En general, la aplicación tiene un buen diseño y estructura. Lo que permite evitar en su mayoría procesos pesados que resten fluidez.
 
