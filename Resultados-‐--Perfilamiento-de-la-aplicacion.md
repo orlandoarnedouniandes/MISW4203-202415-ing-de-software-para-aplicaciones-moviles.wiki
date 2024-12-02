@@ -15,7 +15,8 @@
 
 * A nivel de código propio de la aplicación es notorio que hay un elemento que es `hotspot `para el rendimiento percibido de la aplicación y se puede ver en el flamegraph que son: Las llamadas o peticiones a través de la libreria `retrofit` (la cual es bastante performante). Esta operaciones es esperada que tengan un fuerte impacto en el rendimiento dado que es una tareas `IO`. 
 
-- Para este caso se lograron micro-otimizaciones para evitar el llamado a la API cada vez que se requiera un recurso, pero es inevitable en el boostrap de la app y en la carga inicial de algunas pantallas que no se note un "lag" percibido por el usuario por esto mismo.
+- Para este caso se lograron micro-otimizaciones para evitar el llamado a la API cada vez que se requiera un recurso, pero es inevitable en el boostrap de la app y en la carga inicial de algunas pantallas que no se note un "lag" percibido por el usuario por esto mismo. Ademas ciertas operaciones costosas como insert en los DAO se hace de forma concurrente usando `coroutines`, evitando así bloquear el hilo principal.
+
 
 * En general, la aplicación tiene un buen diseño y estructura. Lo que permite evitar en su mayoría procesos pesados que resten fluidez.
 
