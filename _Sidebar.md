@@ -32,7 +32,7 @@
 * [Sprint 3](Sprint-3)
 > * [APK Semana 8](https://1drv.ms/u/s!AsVilW-NhwgLgf8SUo8wup0nKcxZRA?e=GzXlBy)
 > * [Reunión Semana 7](https://www.youtube.com/watch?v=NcMLaubuhKk)
-> * [Reunión Semana 8](https://www.youtube.com/watch?v=XeGDgATzwV4)
+> * [Reunión Semana 8](https://www.youtube.com/watch?v=mZhp5U-u8dY)
 > * [Retrospectiva sprint 2](https://miro.com/app/board/uXjVLAvqCNs=/?share_link_id=306671102239)
 > * [Diseño Arquitectónico](arquitectura)
 > * [Estrategia-de-pruebas](Estrategia-de-pruebas)
