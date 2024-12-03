@@ -13,7 +13,7 @@ Sprint 3 (Work Space)
 ### Reuniones
 [Reunión Semana 7](https://www.youtube.com/watch?v=NcMLaubuhKk)
 
-[Reunión Semana 8](https://www.youtube.com/watch?v=XeGDgATzwV4)
+[Reunión Semana 8](https://www.youtube.com/watch?v=mZhp5U-u8dY)
 
 ### Retrospectiva
 
